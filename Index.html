@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Happy Raksha Bandhan Kareena ben ❤️</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ffe4ef, #fff2d6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 430px;
+      background: rgba(255, 255, 255, 0.96);
+      padding: 38px 25px;
+      border-radius: 28px;
+      text-align: center;
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+      animation: fadeIn 0.8s ease;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .rakhi {
+      font-size: 65px;
+      animation: float 2s infinite ease-in-out;
+    }
+
+    h1 {
+      margin-top: 15px;
+      color: #d6336c;
+      font-size: 29px;
+    }
+
+    h2 {
+      margin-top: 10px;
+      color: #555;
+      font-size: 23px;
+    }
+
+    p {
+      margin-top: 22px;
+      color: #444;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .highlight {
+      margin-top: 22px;
+      padding: 18px;
+      background: #fff0f5;
+      border-radius: 18px;
+      color: #a92758;
+      font-weight: bold;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 28px;
+      padding: 14px 27px;
+      border: none;
+      border-radius: 30px;
+      background: #d6336c;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.06);
+      background: #b92558;
+    }
+
+    .back {
+      background: #777;
+    }
+
+    .back:hover {
+      background: #555;
+    }
+
+    .signature {
+      margin-top: 28px;
+      color: #888;
+      font-size: 14px;
+    }
+
+    .heart {
+      font-size: 55px;
+      animation: float 2s infinite ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-9px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- FIRST SCREEN -->
+
+  <div class="page" id="page1">
+
+    <div class="rakhi">🪢❤️</div>
+
+    <h1>Happy Raksha Bandhan</h1>
+
+    <h2>Kareena ben 🌸</h2>
+
+    <p>
+      Some relationships are planned,
+      and some simply happen. ❤️
+    </p>
+
+    <div class="highlight">
+      Somehow, without even realizing it,
+      you became my sister. 😂❤️
+      <br><br>
+      And honestly...
+      I'm really glad you did.
+    </div>
+
+    <p>
+      Some bonds don't need an explanation.
+      They just become special.
+    </p>
+
+    <button onclick="openMessage()">
+      A Message For You ❤️
+    </button>
+
+    <div class="signature">
+      — Your brother, Rohit ❤️
+    </div>
+
+  </div>
+
+
+  <!-- SECOND SCREEN -->
+
+  <div class="page hidden" id="page2">
+
+    <div class="heart">❤️</div>
+
+    <h1>For Kareena ben</h1>
+
+    <p>
+      I don't know exactly when our bond
+      became a brother-sister relationship.
+    </p>
+
+    <p>
+      There was no big moment,
+      no special plan...
+      it just happened naturally.
+    </p>
+
+    <p>
+      And sometimes, the relationships
+      we never planned become some of
+      the most special ones.
+    </p>
+
+    <p>
+      So this Raksha Bandhan,
+      I just want to wish you happiness,
+      peace, and countless reasons to smile.
+      ❤️
+    </p>
+
+    <p>
+      Always stay happy,
+      keep smiling,
+      and remember that your brother
+      is always wishing the best for you.
+    </p>
+
+    <p>
+      <strong>Happy Raksha Bandhan, Kareena ben! 🪢❤️</strong>
+    </p>
+
+    <div class="signature">
+      — Your brother, Rohit 😄
+    </div>
+
+    <button class="back" onclick="goBack()">
+      ← Go Back
+    </button>
+
+  </div>
+
+
+  <script>
+
+    function openMessage() {
+      document.getElementById("page1").classList.add("hidden");
+      document.getElementById("page2").classList.remove("hidden");
+    }
+
+    function goBack() {
+      document.getElementById("page2").classList.add("hidden");
+      document.getElementById("page1").classList.remove("hidden");
+    }
+
+  </script>
+
+</body>
+</html>
